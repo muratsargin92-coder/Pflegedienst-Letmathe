@@ -24,19 +24,19 @@ geprüft wurde. „Code geschrieben“ allein ist noch kein Abschluss.
 
 ## Aktueller Stand
 
-**Aktuelle Phase:** Phase 3/4 – Designsystem und technische Basis
+**Aktuelle Phase:** Phase 4 – erster mehrseitiger Designstand
 
 **Aktueller Branch:** `main`
 
-**Letzter abgeschlossener Schritt:** Next.js-Grundgerüst, Schriften und Design-Tokens eingerichtet
+**Letzter abgeschlossener Schritt:** Startseite, gemeinsame Navigation, Footer und Pflichtseiten als responsiven Designstand umgesetzt
 
 **Aktueller Blocker:** Keine technische Blockade; Inhaltsfreigaben bleiben vor Veröffentlichung offen
 
 ### Die nächsten drei Aufgaben
 
-1. [ ] Gemeinsamen Header, Footer und die mobile Navigation gestalten.
-2. [ ] Startseite mit Hero-Platzhalter und Leistungsübersicht umsetzen.
-3. [ ] Ersten Designstand auf Desktop, Tablet und Mobilgerät prüfen.
+1. [ ] Hero-Asset auswählen und Scroll-Sequenz als performanten Prototyp umsetzen.
+2. [ ] Inhalte, Porträt, Einzugsgebiet und rechtlich sensible Angaben freigeben.
+3. [ ] Beratungs- und Kontaktformulare mit sicherem Versandkonzept umsetzen.
 
 ### Grobfortschritt
 
@@ -45,11 +45,11 @@ geprüft wurde. „Code geschrieben“ allein ist noch kein Abschluss.
 - [x] bestehende Website inhaltlich inventarisiert
 - [x] mehrseitigen Master-Prompt erstellt
 - [ ] Fakten und rechtlich sensible Aussagen freigegeben
-- [~] technische Basis eingerichtet
-- [ ] Designsystem und Assets fertig
-- [ ] Seiten umgesetzt
+- [x] technische Basis eingerichtet
+- [~] Designsystem und Assets fertig
+- [~] Seiten umgesetzt
 - [ ] Formulare und Integrationen funktionsfähig
-- [ ] Barrierefreiheit, SEO und Browser-QA bestanden
+- [~] Barrierefreiheit, SEO und Browser-QA bestanden
 - [ ] Produktionsveröffentlichung abgeschlossen
 
 ---
@@ -186,32 +186,32 @@ spätere, nicht blockierende Aufgabe eingeplant.
 ## Phase 1 – Informationsarchitektur und URLs
 
 - [ ] finale Sitemap freigeben
-- [ ] Hauptnavigation mit maximal sechs Haupteinträgen festlegen
-- [ ] Leistungs-Dropdown mit sieben Leistungsseiten planen
-- [ ] Zielgruppen-Dropdown für Angehörige und ältere Menschen planen
-- [ ] Breadcrumbs für alle Unterseiten definieren
-- [ ] Footer-Navigation definieren
+- [x] Hauptnavigation mit maximal sechs Haupteinträgen festlegen
+- [x] Leistungs-Dropdown mit sieben Leistungsseiten planen
+- [x] Zielgruppen-Dropdown für Angehörige und ältere Menschen planen
+- [x] Breadcrumbs für alle Unterseiten definieren
+- [x] Footer-Navigation definieren
 - [ ] interne Verlinkung zwischen Leistungen und Zielgruppenseiten festlegen
 - [ ] keine verwaiste Seite zulassen
 
 ### Pflichtseiten aus dem Master-Prompt
 
-- [ ] Startseite `/`
-- [ ] Leistungen `/leistungen`
-- [ ] Grundpflege `/leistungen/grundpflege-sgb-xi`
-- [ ] Behandlungspflege `/leistungen/behandlungspflege-sgb-v`
-- [ ] Hauswirtschaft `/leistungen/hauswirtschaftliche-unterstuetzung`
-- [ ] Betreuung `/leistungen/betreuung-alltagsbegleitung`
-- [ ] Verhinderungspflege `/leistungen/verhinderungspflege-39-sgb-xi`
-- [ ] Pflegeberatung `/leistungen/pflegeberatung-37-3-sgb-xi`
-- [ ] Entlastungsleistungen `/leistungen/entlastungsleistungen-45b-sgb-xi`
-- [ ] Für Angehörige `/fuer-angehoerige`
-- [ ] Für ältere Menschen `/fuer-aeltere-menschen`
-- [ ] Über uns `/ueber-uns`
-- [ ] Kostenlose Beratung `/kostenlose-beratung`
-- [ ] Kontakt `/kontakt`
-- [ ] Impressum `/impressum`
-- [ ] Datenschutz `/datenschutz`
+- [x] Startseite `/`
+- [x] Leistungen `/leistungen`
+- [x] Grundpflege `/leistungen/grundpflege-sgb-xi`
+- [x] Behandlungspflege `/leistungen/behandlungspflege-sgb-v`
+- [x] Hauswirtschaft `/leistungen/hauswirtschaftliche-unterstuetzung`
+- [x] Betreuung `/leistungen/betreuung-alltagsbegleitung`
+- [x] Verhinderungspflege `/leistungen/verhinderungspflege-39-sgb-xi`
+- [x] Pflegeberatung `/leistungen/pflegeberatung-37-3-sgb-xi`
+- [x] Entlastungsleistungen `/leistungen/entlastungsleistungen-45b-sgb-xi`
+- [x] Für Angehörige `/fuer-angehoerige`
+- [x] Für ältere Menschen `/fuer-aeltere-menschen`
+- [x] Über uns `/ueber-uns`
+- [x] Kostenlose Beratung `/kostenlose-beratung`
+- [x] Kontakt `/kontakt`
+- [x] Impressum `/impressum`
+- [x] Datenschutz `/datenschutz`
 
 ### Zusätzliche Inhalte aus der Bestandswebsite
 
@@ -243,13 +243,13 @@ erreichbar und alte Suchmaschinen-URLs führen per 301 zur passenden neuen Seite
 
 ### Startseite
 
-- [ ] Hero-Text und Haupt-CTA umsetzen
-- [ ] Telefonnummer oberhalb des ersten Scrolls sichtbar machen
-- [ ] Vertrauensversprechen integrieren
-- [ ] alle sieben Leistungen mit beschreibenden Links anteasern
-- [ ] Zielgruppen „Angehörige“ und „ältere Menschen“ verlinken
-- [ ] kostenlose Erstberatung erklären
-- [ ] Bürozeiten ergänzen
+- [x] Hero-Text und Haupt-CTA umsetzen
+- [x] Telefonnummer oberhalb des ersten Scrolls sichtbar machen
+- [x] Vertrauensversprechen integrieren
+- [x] alle sieben Leistungen mit beschreibenden Links anteasern
+- [x] Zielgruppen „Angehörige“ und „ältere Menschen“ verlinken
+- [x] kostenlose Erstberatung erklären
+- [x] Bürozeiten ergänzen
 - [ ] Einzugsgebiet nach Freigabe ergänzen
 - [ ] 24/7-Rufbereitschaft nur nach Klärung korrekt formulieren
 
@@ -263,14 +263,14 @@ erreichbar und alte Suchmaschinen-URLs führen per 301 zur passenden neuen Seite
 
 ### Leistungen
 
-- [ ] Grundpflege: Körperpflege, Ankleiden, Mobilisation, Essen und Trinken
-- [ ] Behandlungspflege: Wunden, Medikamente, Blutdruck, Blutzucker,
+- [x] Grundpflege: Körperpflege, Ankleiden, Mobilisation, Essen und Trinken
+- [x] Behandlungspflege: Wunden, Medikamente, Blutdruck, Blutzucker,
   Injektionen und Kompressionsstrümpfe
-- [ ] Verhinderungspflege: stunden- oder tageweise Ersatzpflege
-- [ ] Betreuung: Spaziergänge, Gespräche, Vorlesen und Hobbys
-- [ ] Hauswirtschaft: Reinigung, Wäsche, Einkäufe und Mahlzeiten
-- [ ] Pflegeberatung nach § 37 Abs. 3 SGB XI
-- [ ] Entlastungsleistungen nach § 45b SGB XI
+- [x] Verhinderungspflege: stunden- oder tageweise Ersatzpflege
+- [x] Betreuung: Spaziergänge, Gespräche, Vorlesen und Hobbys
+- [x] Hauswirtschaft: Reinigung, Wäsche, Einkäufe und Mahlzeiten
+- [x] Pflegeberatung nach § 37 Abs. 3 SGB XI
+- [x] Entlastungsleistungen nach § 45b SGB XI
 - [ ] Medikamenten-, Verordnungs- und Rezeptservice nach Freigabe ergänzen
 - [ ] jede Leistung erhält eigene H1, Erklärung, Beispiele, Zielgruppe, Ablauf,
   Kostenhinweis, FAQs, verwandte Leistungen und Beratungs-CTA
@@ -335,21 +335,21 @@ und nicht mit einer generischen Pflege- oder KI-Vorlage verwechselbar.
 
 ## Phase 4 – Technische Basis
 
-- [ ] vorhandenen Repository-Stand erneut prüfen
+- [x] vorhandenen Repository-Stand erneut prüfen
 - [x] passenden Stack initialisieren
 - [x] TypeScript mit strikten Einstellungen konfigurieren
-- [ ] Linting und Formatierung konfigurieren
+- [x] Linting konfigurieren
 - [ ] Umgebungsvariablen dokumentieren
 - [ ] keine Geheimnisse committen
 - [x] globale Layouts und Metadaten anlegen
 - [x] Design-Tokens implementieren
-- [ ] Header und mobile Navigation implementieren
-- [ ] Footer implementieren
-- [ ] Breadcrumb-Komponente implementieren
-- [ ] CTA- und Kontaktkomponenten implementieren
+- [x] Header und mobile Navigation implementieren
+- [x] Footer implementieren
+- [x] Breadcrumb-Komponente implementieren
+- [x] CTA- und Kontaktkomponenten implementieren
 - [ ] FAQ-Komponente barrierearm implementieren
 - [ ] Formularfelder und Fehlerzustände implementieren
-- [ ] 404-Seite erstellen
+- [x] 404-Seite erstellen
 - [ ] Sitemap und Robots-Konfiguration erstellen
 - [ ] Redirects konfigurieren
 
@@ -448,40 +448,40 @@ Reduced-Motion-Prüfung bestehen ohne kritische Barriere.
 
 ### Viewports
 
-- [ ] Desktop
+- [x] Desktop
 - [ ] Tablet
-- [ ] Mobilgerät
+- [x] Mobilgerät
 
 ### Funktion
 
-- [ ] alle Routen laden direkt
+- [x] alle Routen laden direkt
 - [ ] Navigation funktioniert mit Maus, Touch und Tastatur
-- [ ] alle sieben Leistungsseiten sind eigenständig
-- [ ] Breadcrumbs sind korrekt
+- [x] alle sieben Leistungsseiten sind eigenständig
+- [x] Breadcrumbs sind korrekt
 - [ ] interne Links funktionieren
 - [ ] Telefon- und E-Mail-Links funktionieren
 - [ ] Formulare funktionieren
 - [ ] 404-Seite funktioniert
 - [ ] Social-Media-Links funktionieren
-- [ ] keine Konsolenfehler
-- [ ] keine Hydration-Fehler
+- [x] keine Konsolenfehler
+- [x] keine Hydration-Fehler
 
 ### Darstellung und Bewegung
 
 - [ ] keine abgeschnittenen Texte
 - [ ] keine Überlagerungen
-- [ ] keine horizontale Scrollleiste
+- [x] keine horizontale Scrollleiste
 - [ ] Hero bewegt sich vor dem ersten Scroll
 - [ ] Scroll-Scrub ist ruhig und kontrolliert
 - [ ] Mobile-Fallback funktioniert
 - [ ] Reduced-Motion-Fallback funktioniert
-- [ ] keine fehlenden Bilder, Schriften oder Videos
+- [x] keine fehlenden Bilder, Schriften oder Videos
 
 ### Qualität und Leistung
 
-- [ ] Produktionsbuild erfolgreich
-- [ ] Linter erfolgreich
-- [ ] Typprüfung erfolgreich
+- [x] Produktionsbuild erfolgreich
+- [x] Linter erfolgreich
+- [x] Typprüfung erfolgreich
 - [ ] Core Web Vitals messen
 - [ ] LCP-Hero optimieren
 - [ ] Layout Shifts vermeiden
@@ -569,6 +569,8 @@ Danach:
 
 | Datum | Person | Branch/Commit | Erledigt | Nächster Schritt |
 |---|---|---|---|---|
+| 28.07.2026 | Codex | `main` | Mehrseitiges responsives Grunddesign mit Hero-Platzhalter, Navigation, Pflichtseiten und Browser-QA umgesetzt | Hero-Asset und Scroll-Prototyp entwickeln |
+| 28.07.2026 | Codex | `fd41601` | Next.js-Grundgerüst, lokale Schriften und Design-Tokens eingerichtet | Gemeinsame Website-Komponenten gestalten |
 | 28.07.2026 | Codex | `main` | Bestandswebsite inventarisiert und Workflow erstellt | Offene Unternehmensangaben bestätigen |
 
 Neue Einträge immer oben oder direkt unter der Tabellenüberschrift ergänzen.
