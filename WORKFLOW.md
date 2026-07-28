@@ -1,7 +1,9 @@
 # Website-Workflow – Pflegedienst Herzenspflege
 
-Stand: 28.07.2026  
-Repository: `muratsargin92-coder/Pflegedienst-Letmathe`  
+Stand: 28.07.2026
+
+Repository: `muratsargin92-coder/Pflegedienst-Letmathe`
+
 Produktionsdomain: `https://www.pflegedienst-herzenspflege.de/`
 
 Dieses Dokument ist die zentrale Fortschritts- und Übergabeliste für alle Personen,
@@ -22,9 +24,12 @@ geprüft wurde. „Code geschrieben“ allein ist noch kein Abschluss.
 
 ## Aktueller Stand
 
-**Aktuelle Phase:** Phase 0 – Fakten und Projektumfang bestätigen  
-**Aktueller Branch:** `main`  
-**Letzter abgeschlossener Schritt:** Bestandswebsite und Master-Prompt ausgewertet  
+**Aktuelle Phase:** Phase 0 – Fakten und Projektumfang bestätigen
+
+**Aktueller Branch:** `main`
+
+**Letzter abgeschlossener Schritt:** Bestandswebsite und Master-Prompt ausgewertet
+
 **Aktueller Blocker:** Inhaltliche Freigaben im Abschnitt „Offene Entscheidungen“
 
 ### Die nächsten drei Aufgaben
