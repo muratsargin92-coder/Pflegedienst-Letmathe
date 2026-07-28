@@ -24,19 +24,19 @@ geprüft wurde. „Code geschrieben“ allein ist noch kein Abschluss.
 
 ## Aktueller Stand
 
-**Aktuelle Phase:** Phase 0 – Fakten und Projektumfang bestätigen
+**Aktuelle Phase:** Phase 3/4 – Designsystem und technische Basis
 
 **Aktueller Branch:** `main`
 
-**Letzter abgeschlossener Schritt:** Bestandswebsite und Master-Prompt ausgewertet
+**Letzter abgeschlossener Schritt:** Next.js-Grundgerüst, Schriften und Design-Tokens eingerichtet
 
-**Aktueller Blocker:** Inhaltliche Freigaben im Abschnitt „Offene Entscheidungen“
+**Aktueller Blocker:** Keine technische Blockade; Inhaltsfreigaben bleiben vor Veröffentlichung offen
 
 ### Die nächsten drei Aufgaben
 
-1. [ ] Einzugsgebiet „Iserlohn, Hagen und Umgebung“ durch die Geschäftsführung bestätigen.
-2. [ ] Umfang und Zielgruppe der 24/7-Rufbereitschaft schriftlich klären.
-3. [ ] Master-Prompt als `docs/MASTER-BRIEF.md` in das Repository übernehmen.
+1. [ ] Gemeinsamen Header, Footer und die mobile Navigation gestalten.
+2. [ ] Startseite mit Hero-Platzhalter und Leistungsübersicht umsetzen.
+3. [ ] Ersten Designstand auf Desktop, Tablet und Mobilgerät prüfen.
 
 ### Grobfortschritt
 
@@ -45,7 +45,7 @@ geprüft wurde. „Code geschrieben“ allein ist noch kein Abschluss.
 - [x] bestehende Website inhaltlich inventarisiert
 - [x] mehrseitigen Master-Prompt erstellt
 - [ ] Fakten und rechtlich sensible Aussagen freigegeben
-- [ ] technische Basis eingerichtet
+- [~] technische Basis eingerichtet
 - [ ] Designsystem und Assets fertig
 - [ ] Seiten umgesetzt
 - [ ] Formulare und Integrationen funktionsfähig
@@ -302,9 +302,9 @@ zielgruppengerecht und frei von erfundenen Leistungs- oder Kostenzusagen.
 
 ## Phase 3 – Designsystem und Assets
 
-- [ ] Farb-Tokens aus dem Master-Prompt anlegen
+- [x] Farb-Tokens aus dem Master-Prompt anlegen
 - [ ] Kontrast jeder Text-/Hintergrund-Kombination prüfen
-- [ ] Cormorant Garamond, Source Sans 3 und optional Parisienne selbst hosten
+- [x] Cormorant Garamond und Source Sans 3 über den Build selbst hosten
 - [ ] responsive Typografie-Skala definieren
 - [ ] Abstands-, Radius-, Fokus- und Schatten-Tokens definieren
 - [ ] Aquarellherz als zentrales Markenelement erstellen
@@ -336,13 +336,13 @@ und nicht mit einer generischen Pflege- oder KI-Vorlage verwechselbar.
 ## Phase 4 – Technische Basis
 
 - [ ] vorhandenen Repository-Stand erneut prüfen
-- [ ] passenden Stack initialisieren
-- [ ] TypeScript mit strikten Einstellungen konfigurieren
+- [x] passenden Stack initialisieren
+- [x] TypeScript mit strikten Einstellungen konfigurieren
 - [ ] Linting und Formatierung konfigurieren
 - [ ] Umgebungsvariablen dokumentieren
 - [ ] keine Geheimnisse committen
-- [ ] globale Layouts und Metadaten anlegen
-- [ ] Design-Tokens implementieren
+- [x] globale Layouts und Metadaten anlegen
+- [x] Design-Tokens implementieren
 - [ ] Header und mobile Navigation implementieren
 - [ ] Footer implementieren
 - [ ] Breadcrumb-Komponente implementieren
